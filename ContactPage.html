@@ -10,24 +10,40 @@
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="ContactPage.css" />
   <link rel="stylesheet" href="chat-widget.css" />
-    <link rel="stylesheet" href="nav-morph.css" />
+  <link rel="stylesheet" href="nav-morph.css" />
+  <link rel="stylesheet" href="secondary-navbar.css" />
 </head>
-
 <body>
-  <div class="head-flex-box">
-    <div class="head-flex">
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo navbar-logo-trigger" aria-label="Esteban's home">
+        <svg class="personal-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1458 1458">
+          <path fill="#ffffff" d="M635 384.7c-9.6 3.3-13.8 16.6-8.1 26 2.5 4.1 8.3 6.6 15.6 6.8 6.6.1 9.9 1.4 11.6 4.6 1.7 3.3 1.6 127.2-.1 132.5-3.8 11.5-11.9 21-21.5 25.3s-37.7 20.3-45.5 25.9c-15.7 11.3-17.2 12.6-30.9 26.2-18 17.7-22.2 22.8-33.5 39.8-8.8 13.3-22.3 39.8-27.4 53.7-5.5 15-11.8 41.3-14 58-2.1 15.6-2.2 48-.3 63 3 23.6 5.2 33.9 11.6 53 5.5 16.5 6 17.7 15.7 37 21.9 43.4 57.8 81.2 100.3 105.3 27.2 15.4 41.7 21 70 27.3 23.2 5.1 48.7 6.9 72.2 5 15.7-1.2 42.6-7.2 60-13.2 14-4.9 41-18.7 54.3-27.8 5.2-3.6 11.4-7.8 13.7-9.3 2.3-1.6 11-9.2 19.3-16.9 18.7-17.4 35.5-38 46.8-57.4 9.4-16.1 23.9-51.3 27.3-66.4 5.3-23.8 7.1-37 7.6-58.7.5-19.3.3-24.2-1.6-38-3.9-28.6-6.7-39.9-16.1-65-4.9-13.2-13.7-32.1-16.4-35.4-.7-.8-2.7-4.2-4.6-7.5-1.8-3.3-7.1-11.1-11.8-17.4-23.4-31.5-62.6-63.6-93.6-76.8-13.6-5.7-22.7-13.6-27.8-24l-3.3-6.8-.5-60.5c-.3-33.3-.2-62.8.2-65.5 1-6.9 3.6-9 12.3-9.9 7.6-.8 10.8-2.1 14.8-6.3 7.2-7.7 5.1-19.9-4.5-25.3l-4.3-2.5h-92c-69.2 0-92.8.3-95.5 1.2m130.5 199.7c18.6 2.6 44.8 11 65.9 21.1 15.4 7.4 17.2 8.5 33.1 19.9 18.9 13.6 42.3 37.2 53.8 54.4 2.1 3.1 4.5 6.4 5.2 7.2s3 4.6 5.1 8.5c15.6 28.6 23.7 51.9 29.1 83 2.6 14.8 2.8 18 2.8 43 0 18.1-.4 28.3-1.2 31-.7 2.2-2 8.3-2.9 13.5-1.8 10.3-5 23.3-6.4 26.5-.6 1.1-2.4 6-4.1 10.9-3.7 10.7-14.5 32.9-21.7 44.7-12.8 20.8-30.9 41.3-50 56.6-13.4 10.7-41.4 29-47.3 30.8-1.3.4-5.5 2.2-9.4 4-24.5 11.2-67.8 20-89.2 18.1-12.1-1.1-24.3-3.3-30.3-5.4-6.1-2.2-21.7-10.5-28.9-15.4-7-4.8-21.8-20.3-26.9-28.2-7-10.9-13.8-26.3-15.6-35.2-4.4-21.8-4.1-36.5 1.1-56.4 4.5-17.3 11.1-30.5 21.7-42.9 9.2-10.8 17.5-17.8 28.2-23.9 17.4-10 26.5-12.7 50.9-14.7 32.8-2.8 53.3-10.1 73.4-26.2 14.2-11.3 24.9-25.3 33-43 4.6-9.9 6.2-15.6 10.1-34.6 3.3-16.2-1.5-47.2-10.2-66.7-7.5-16.6-22.7-35.6-34.9-43.5-3.7-2.4-7-4.8-7.4-5.4-1.1-1.8-17.4-9.6-25-12-3.8-1.2-8.5-2.7-10.4-3.3s-9.5-1.6-16.9-2.2c-12.2-1.1-13.7-1.4-15.4-3.6-2.9-3.6-2.1-8.9 1.7-11.5 2.8-1.8 4.1-1.9 15-1.4 6.6.3 17.4 1.4 24 2.3m-57.7 2.6c-2.3 8.9 2.2 18.9 10.3 23.1q4.2 2.1 13.8 3c19.7 1.8 30.3 4.5 42.6 10.6 20.8 10.4 39.5 31 48.7 53.5 5.4 13.4 8.6 35.4 6.9 48.2-4.3 32-16.6 54.9-39.4 73.1-16.8 13.4-33.8 19.3-61.9 21.5-23.9 1.8-34.6 4.4-51.2 12.5-23.9 11.6-42.7 30.4-55.7 55.7-6.5 12.8-8.3 18.2-11.5 34.7-2.4 12.1-2.6 15.1-2.1 28.1.8 21.1 4.6 36.1 13.6 53.5 5.8 11.2 15.1 24.3 22.4 31.5 3.1 3 5.4 5.6 5.3 5.8-.7.6-21.7-8.8-29.9-13.4-42.6-24.2-74.1-57.5-96.7-102.4-5.5-11-14.2-34.4-16.8-45.5-10.6-44.2-10.8-79.6-.6-120.9 7.3-29.4 15.2-47.7 31.2-72.5 27.1-42.2 66.7-73.5 116.9-92.6 12.6-4.8 51.6-13.3 54.4-11.8.4.1.2 2.1-.3 4.3Z"/>
+          <path fill="#ffffff" d="m683.7 905.7-4.7 4.8 17.5 17.5 17.5 17.5-17.6 17.9-17.5 17.9 5 5.1 5.1 5.1 22.5-22.5c12.4-12.4 22.5-22.9 22.5-23.4 0-1.2-43.2-44.6-44.5-44.6-.5 0-3.2 2.1-5.8 4.7m51.5 78 .3 6.8h60l.3-6.8.3-6.7h-61.2zm29.1-331.8c-11.6 2.5-21.5 4.9-21.9 5.4-.4.4 1.9 3.4 5.1 6.7l6 6-15.5 15.5-15.5 15.5-12-12c-6.6-6.6-12.5-12-13-12-1.3 0-52.5 51.2-52.5 52.5 0 1.6 8.4 9.5 10 9.5.8 0 10.7-9.2 22-20.5l20.5-20.5 12 12c6.6 6.6 12.5 12 13 12 .6 0 10.3-9.2 21.4-20.5l20.3-20.5 6.5 5.8c3.5 3.1 6.7 5.7 7.1 5.7.6 0 9.1-39.8 9.2-43.3 0-1.2-.3-2.1-.7-2.1-.5.1-10.3 2.2-22 4.8Z"/>
+          <path fill="#ffffff" d="M753 745v40h16v-80h-16zm-63 8.5v31.6l7.5-.3 7.6-.3.1-31 .2-31-7.7-.3-7.7-.3zm31.4-17.2c-.2.7-.3 11.8-.2 24.7l.3 23.5 7.8.3 7.7.3V735h-7.5c-5.2 0-7.7.4-8.1 1.3m-60.1 14.4-3.3.4V785h16l-.2-17.3-.3-17.2-4.5-.1c-2.5-.1-6 .1-7.7.3Z"/>
+        </svg>
+      </a>
+      <button class="mobile-menu-button" type="button" aria-controls="mobile-navigation" aria-expanded="false" aria-label="Open navigation menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="nav-and-actions" id="mobile-navigation">
         <nav id="navbar">
-            <ul>
-              <li><a class="nav-link" href="https://github.com/EsteBot" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-              <li><a class="nav-link" href="ResumePage.html">Resume</a></li>
-              <li><a class="nav-link" href="PublicationPage.html">Publications & Presentations</a></li>
-              <li><a class="nav-link" href="AccomplishmentsPage.html">Accomplishments</a></li>
-              <li><a class="nav-link" href="MyJourneyPage.html">My Journey</a></li>
-              <li><a class="nav-link" href="ContactPage.html">Contact</a></li>
-            </ul>
+          <ul>
+            <li><a class="nav-link" href="https://github.com/EsteBot" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a></li>
+            <li><a class="nav-link" href="ResumePage.html" aria-label="Resume">Resume</a></li>
+            <li><a class="nav-link" href="PublicationPage.html" aria-label="Research">Research</a></li>
+            <li><a class="nav-link" href="AccomplishmentsPage.html" aria-label="Credentials">Credentials</a></li>
+            <li><a class="nav-link" href="MyJourneyPage.html" aria-label="Path">My Path</a></li>
+            <li><a class="nav-link" href="LabNotesPage.html" aria-label="Research and Development Logs">R&amp;D Log</a></li>
+            <li><a class="nav-link" aria-current="page" href="ContactPage.html" aria-label="Contact">Contact</a></li>
+          </ul>
         </nav>
+      </div>
+      <button id="ai-chat-button" class="header-chat-btn" onclick="toggleChat()">Ask Este <span class="chat-button-icon" aria-hidden="true">☣︎</span> Bot</button>
     </div>
-  </div>
+  </header>
+
   <main class="content">
     <section class="contact-body">
       <div class="terminal-container">
@@ -35,99 +51,197 @@
           <div class="terminal-symbol" aria-hidden="true">
             <span>&gt;_</span>
           </div>
-          <div class="terminal-title">contact_protocols.py</div>
+          <div class="terminal-title" id="terminal-tab-title">contact_protocols.py</div>
+          <div class="terminal-lang" id="terminal-mode-badge" aria-hidden="true">Python • UTF-8</div>
         </div>
 
-        <div class="terminal-body">
-          <pre id="typewriter" class="code-output"></pre><span id="cursor" class="cursor">|</span>
+        <div class="terminal-body" id="terminal-viewport" title="Click to finish typing">
+          <div id="code-view" class="pane-view">
+            <pre id="typewriter" class="code-output"></pre><span id="cursor" class="cursor">|</span>
+          </div>
 
-          <div id="interactive-prompt" class="hidden">
-            <span class="prompt-text">&gt;&gt;&gt; reach_out(impressed=</span>
-            <button class="param-btn true-btn" type="button" onclick="runProtocol(true)">True</button>
-            <span class="prompt-text">/</span>
-            <button class="param-btn false-btn" type="button" onclick="runProtocol(false)">False</button>
-            <span class="prompt-text">)</span>
+          <div id="output-view" class="pane-view hidden" aria-live="polite"></div>
+        </div>
 
-            <div id="function-output"></div>
+        <div class="terminal-toolbar">
+          <div class="param-control" role="group" aria-label="Select impressed argument">
+            <span class="toolbar-label">impressed =</span>
+            <button type="button" id="toggle-true" class="bool-pill active-true" onclick="setImpressed(true)">True</button>
+            <button type="button" id="toggle-false" class="bool-pill" onclick="setImpressed(false)">False</button>
+          </div>
+
+          <div class="toolbar-actions">
+            <button type="button" id="reset-btn" class="secondary-btn hidden" onclick="showCodeView()">&larr; Code</button>
+            <button type="button" id="run-btn" class="run-btn" onclick="executeProtocol()">&#9654; Run</button>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <div class="bottom-flex-box">
-    <div class="return-icon">
-      <a href="index.html"><img
-            src="https://1drv.ms/i/s!ArWyPNkF5S-foaFRS7NmX5PhB36xhQ?embed=1&width=512&height=512"
-            alt="home profile logo"
-            loading="eager"
-            class="logo-img"
-            width="100px">
-      </a></div>
-  </div>
-
   <script>
-    const codeText = `def reach_out(impressed: bool):
-    contact_info = {
-        "phone": "(303) 548-0325",
-        "email": "estestyle@gmail.com",
-        "linkedIn": "https://www.linkedin.com/in/estestyle/"
-    }
+    const codeTokens = [
+      { text: "def", cls: "tok-keyword" },
+      { text: " ", cls: "tok-plain" },
+      { text: "reach_out", cls: "tok-func" },
+      { text: "(impressed: ", cls: "tok-plain" },
+      { text: "bool", cls: "tok-type" },
+      { text: " = ", cls: "tok-plain" },
+      { text: "True", cls: "tok-bool" },
+      { text: "):\n    contact_info = {\n        ", cls: "tok-plain" },
+      { text: '"phone"', cls: "tok-key" },
+      { text: ": ", cls: "tok-plain" },
+      { text: '"(303) 548-0325"', cls: "tok-str" },
+      { text: ",\n        ", cls: "tok-plain" },
+      { text: '"email"', cls: "tok-key" },
+      { text: ": ", cls: "tok-plain" },
+      { text: '"estestyle@gmail.com"', cls: "tok-str" },
+      { text: ",\n        ", cls: "tok-plain" },
+      { text: '"linkedin"', cls: "tok-key" },
+      { text: ": ", cls: "tok-plain" },
+      { text: '"linkedin.com/in/estestyle/"', cls: "tok-str" },
+      { text: "\n    }\n\n    ", cls: "tok-plain" },
+      { text: "if", cls: "tok-keyword" },
+      { text: " impressed:\n        ", cls: "tok-plain" },
+      { text: "print", cls: "tok-builtin" },
+      { text: "(", cls: "tok-plain" },
+      { text: '"Excellent choice. Let\'s build."', cls: "tok-str" },
+      { text: ")\n        ", cls: "tok-plain" },
+      { text: "return", cls: "tok-keyword" },
+      { text: " contact_info\n    ", cls: "tok-plain" },
+      { text: "else", cls: "tok-keyword" },
+      { text: ":\n        ", cls: "tok-plain" },
+      { text: "return", cls: "tok-keyword" },
+      { text: " ", cls: "tok-plain" },
+      { text: '"Review more of Esteban\'s projects!"', cls: "tok-str" }
+    ];
 
-    if impressed:
-        print("Excellent choice. Let's build.")
-        return contact_info
-    else:
-        return "Review more of Esteban's projects!"`;
+    let isImpressed = true;
+    let showingOutput = false;
+    let tokenIdx = 0;
+    let charIdx = 0;
+    let currentSpan = null;
+    let typingTimer = null;
+    let animationDone = false;
+    const speed = 10;
 
-    let index = 0;
-    const speed = 25;
+    function finishTypingImmediately() {
+      if (animationDone) return;
+      animationDone = true;
+      clearTimeout(typingTimer);
 
-    function appendTypedCharacter(character) {
       const typewriter = document.getElementById("typewriter");
+      typewriter.textContent = "";
 
-      if (character === "\n") {
-        typewriter.appendChild(document.createElement("br"));
-      } else {
-        typewriter.appendChild(document.createTextNode(character));
+      for (const token of codeTokens) {
+        const span = document.createElement("span");
+        span.className = token.cls;
+        span.textContent = token.text;
+        typewriter.appendChild(span);
       }
+
+      document.getElementById("cursor").style.display = "none";
     }
 
     function typeWriter() {
-      if (index < codeText.length) {
-        appendTypedCharacter(codeText.charAt(index));
-        index++;
-        setTimeout(typeWriter, speed);
+      if (animationDone) return;
+      const typewriter = document.getElementById("typewriter");
+
+      if (tokenIdx < codeTokens.length) {
+        const token = codeTokens[tokenIdx];
+        if (!currentSpan) {
+          currentSpan = document.createElement("span");
+          currentSpan.className = token.cls;
+          typewriter.appendChild(currentSpan);
+        }
+
+        currentSpan.appendChild(document.createTextNode(token.text.charAt(charIdx)));
+        charIdx++;
+
+        if (charIdx >= token.text.length) {
+          tokenIdx++;
+          charIdx = 0;
+          currentSpan = null;
+        }
+        typingTimer = setTimeout(typeWriter, speed);
       } else {
+        animationDone = true;
         document.getElementById("cursor").style.display = "none";
-        document.getElementById("interactive-prompt").classList.remove("hidden");
       }
     }
 
-    function runProtocol(impressed) {
-      const outputDiv = document.getElementById("function-output");
+    function setImpressed(value) {
+      isImpressed = value;
+      document.getElementById("toggle-true").classList.toggle("active-true", value);
+      document.getElementById("toggle-false").classList.toggle("active-false", !value);
 
-      if (impressed) {
-        outputDiv.innerHTML = `
-          <div class="repl-line success-output"><span class="prompt-marker">&gt;&gt;&gt;</span> Excellent choice. Let's build.</div>
-          <div class="repl-line success-output"><span class="prompt-marker">&gt;&gt;&gt;</span></div>
-          <div class="repl-line success-output">{</div>
-          <div class="repl-line success-output">&nbsp;&nbsp;&nbsp;&nbsp;"phone": "<a class='terminal-link' href='tel:3035480325'>+1 (303) 548-0325</a>",</div>
-          <div class="repl-line success-output">&nbsp;&nbsp;&nbsp;&nbsp;"email": "<a class='terminal-link' href='mailto:estestyle@gmail.com'>estestyle@gmail.com</a>",</div>
-          <div class="repl-line success-output">&nbsp;&nbsp;&nbsp;&nbsp;"linkedIn": "<a class='terminal-link' href='https://www.linkedin.com/in/estestyle/' target='_blank' rel='noopener'>linkedin.com/in/estestyle</a>"</div>
-          <div class="repl-line success-output">}</div>
-          <div class="repl-line success-output"><span class="prompt-marker">&gt;&gt;&gt;</span></div>
+      if (showingOutput) {
+        executeProtocol();
+      }
+    }
+
+    function showCodeView() {
+      showingOutput = false;
+      finishTypingImmediately();
+      document.getElementById("output-view").classList.add("hidden");
+      document.getElementById("code-view").classList.remove("hidden");
+      document.getElementById("reset-btn").classList.add("hidden");
+      document.getElementById("terminal-tab-title").textContent = "contact_protocols.py";
+      document.getElementById("terminal-mode-badge").textContent = "Python • UTF-8";
+      document.getElementById("run-btn").classList.remove("nudge-pulse");
+    }
+
+    function executeProtocol() {
+      finishTypingImmediately();
+      showingOutput = true;
+
+      const codeView = document.getElementById("code-view");
+      const outputView = document.getElementById("output-view");
+      const resetBtn = document.getElementById("reset-btn");
+      const runBtn = document.getElementById("run-btn");
+      const truePill = document.getElementById("toggle-true");
+
+      codeView.classList.add("hidden");
+      outputView.classList.remove("hidden");
+      resetBtn.classList.remove("hidden");
+      document.getElementById("terminal-tab-title").textContent = "REPL • stdout";
+      document.getElementById("terminal-mode-badge").textContent = isImpressed ? "Exit 0" : "HTTP 418";
+
+      if (isImpressed) {
+        truePill.classList.remove("nudge-pulse");
+        runBtn.classList.remove("nudge-pulse");
+        outputView.innerHTML = `
+          <div class="repl-line"><span class="prompt-marker">&gt;&gt;&gt;</span> <span class="tok-func">reach_out</span>(<span class="tok-plain">impressed=</span><span class="tok-bool">True</span>)</div>
+          <div class="repl-line success-output">Excellent choice. Let's build.</div>
+          <div class="repl-line">{</div>
+          <div class="repl-line dict-entry"><span class="dict-key-col"><span class="tok-key">'phone'</span>:</span><span class="tok-str">'<a class="terminal-link" href="tel:3035480325">+1 (303) 548-0325</a>'</span>,</div>
+          <div class="repl-line dict-entry"><span class="dict-key-col"><span class="tok-key">'email'</span>:</span><span class="tok-str">'<a class="terminal-link" href="mailto:estestyle@gmail.com">estestyle@gmail.com</a>'</span>,</div>
+          <div class="repl-line dict-entry"><span class="dict-key-col"><span class="tok-key">'linkedin'</span>:</span><span class="tok-str">'<a class="terminal-link" href="https://www.linkedin.com/in/estestyle/" target="_blank" rel="noopener">linkedin.com/in/estestyle</a>'</span></div>
+          <div class="repl-line">}</div>
+          <div class="repl-line"><span class="prompt-marker">&gt;&gt;&gt;</span> <span class="cursor">|</span></div>
         `;
       } else {
-        outputDiv.innerHTML = `
-          <div class="repl-line error-output"><span class="prompt-marker">&gt;&gt;&gt;</span> "Review more of Esteban's projects!"</div>
-          <div class="repl-line error-output"><span class="prompt-marker">&gt;&gt;&gt;</span> Error 418: Teapot / Missing enthusiasm. Try clicking 'True'.</div>
+        truePill.classList.add("nudge-pulse");
+        outputView.innerHTML = `
+          <div class="repl-line"><span class="prompt-marker">&gt;&gt;&gt;</span> <span class="tok-func">reach_out</span>(<span class="tok-plain">impressed=</span><span class="tok-bool">False</span>)</div>
+          <div class="repl-line error-output">'Review more of Esteban\'s projects!'</div>
+          <div class="repl-line error-output">HTTPError: 418 I'm a teapot — Missing enthusiasm.</div>
+          <div class="repl-line"><span class="prompt-marker">&gt;&gt;&gt;</span> <span class="cursor">|</span></div>
+          <div class="repl-line muted-hint"># Tip: Switch impressed to True below to unlock contact details.</div>
         `;
       }
     }
 
-    window.addEventListener("load", typeWriter);
+    window.addEventListener("load", () => {
+      document.getElementById("terminal-viewport").addEventListener("click", (e) => {
+        if (!showingOutput && !e.target.closest("button, a")) {
+          finishTypingImmediately();
+        }
+      });
+      typeWriter();
+    });
   </script>
-    <script src="nav-morph.js"></script>
+  <script src="nav-morph.js"></script>
+  <script src="secondary-navbar.js"></script>
 </body>
 </html>
