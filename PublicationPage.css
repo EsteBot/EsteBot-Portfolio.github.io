@@ -1,195 +1,239 @@
-/* Publication Styles Settings */
-
-.head-flex-box {
-    display: flex;
-    justify-content: center; /* Center the flex items horizontally */
-    flex-wrap: wrap;
-    background-color: #3a4b53;
-    height: 50%;
-    width: 100%;
-}
-
-.head-flex {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    padding: 10px 20px;
-    font-family: 'Hanken Grotesk', sans-serif;
-}
-
-#navbar ul {
-    list-style-type: none;
-    padding: 0;
-    margin: 0; /* Remove default margin */
-    display: flex; /* Use flexbox */
-    justify-content: center; /* Center the flex items horizontally */
-    flex-wrap: wrap;
-    font-family: 'Hanken Grotesk', sans-serif;
-}
-
-#navbar ul li {
-    margin: 5px 20px; /* Add spacing between navbar items */
-    font-family: 'Hanken Grotesk', sans-serif;
-}
-
-#navbar .nav-link {
-    display: inline-block; /* Limits clickable link area to text */
-    text-decoration: none;
-    color: rgb(70, 175, 245);
-    padding: 7px 10px;
-    font-family: 'Hanken Grotesk', sans-serif;
-    border: 2px solid rgb(90, 129, 155); /* Add border */
-    border-radius: 4px; /* Rounded corners */
-    transition: background-color 0.2s, color 0.2s; /* Smooth transition for hover effect */
-}
-
-#navbar .nav-link:hover {
-    background-color: rgba(255, 255, 255, 0.1); /* Lighten the background on hover */
-    border-radius: 4px; /* Rounded corners for the hover effect */
-}
-
+/* Research archive, styled to match the credentials page */
 body {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    background-color: rgb(90, 113, 133);
-    margin-bottom: 0px;
+    min-height: 100dvh;
+    padding-bottom: 1.5rem;
+    overflow-x: hidden;
+    background: radial-gradient(circle at 50% 0%, rgba(70, 175, 245, 0.16), transparent 45%), rgb(90, 113, 133);
+    color: #f4faff;
     font-family: 'Hanken Grotesk', sans-serif;
-}
-
-.card-container {
-    display: block;
-    gap: 20px;
-    max-width: 80%;
-    margin: 0 auto;
-    padding-top: 3%;
-
-}
-
-.card {
-    background-color: rgb(117, 186, 251);
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    text-align: center;
-    transition: transform 0.2s, box-shadow 0.2s;
-    height: auto; /* Set a fixed height */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    box-sizing: border-box; /* Include padding and border in the element's total width and height */
-    margin-bottom: 3%;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
-}
-
-/* Card title */
-.card h3, h4{
-    margin-left: 5%;
-    margin-right: 5%;
-    color: #333;
-    font-family: 'Hanken Grotesk', sans-serif;
-    line-height: 1.4;
-}
-
-h1 {
-    color: #000;
 }
 
 .title {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 10%;
-    font-family: 'Hanken Grotesk', sans-serif;
+    margin: 2rem 1rem 0.5rem;
+    color: #0b1620;
+    font-size: clamp(2rem, 5vw, 3rem);
+    text-align: center;
+    letter-spacing: -0.02em;
 }
 
-h3.j-label {
-    margin-bottom: -0.8em; /* Adjust the value as needed to reduce space */
-}
-
-h3.title {
-    margin-top: 4%;
-    font-family: 'Hanken Grotesk', sans-serif;
-    font-weight: bold;
-    color: black
-}
-
-h4.auth {
-    font-family: 'Hanken Grotesk', sans-serif;
-}
-
-em {
-    color: #137577; /* Change this to the desired color */
-    font-style: italic; /* Optional: Ensure the text is italicized */
-}
-
-ul li.cite{
-    font-size: large;
-    padding-bottom: 7%;
-}
-
-.divider {
-    position: relative;
-    height: 2rem;
-    width: 90%;
-    overflow: hidden;
-    color: rgb(117, 186, 251);
-    font-family: monospace;
-    font-size: 0.9rem;
-    font-weight: 700;
-    letter-spacing: 0;
-    line-height: 2rem;
-    margin:  0; /* Adjust margin as needed */
-    opacity: 0.9;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
-}
-
-.divider::before {
-    content: "📜";
-    display: flex;
-    align-items: center;
-    height: 100%;
-    position: relative;
-    z-index: 1;
-    width: max-content;
-    margin: 0 auto;
-    padding: 0 0.75rem;
-    background-color: rgb(90, 113, 133);
-    font-size: 1.75rem;
+.cntr-txt {
+    max-width: 60rem;
+    margin: 0.5rem 1rem;
+    color: rgb(224, 243, 255);
     text-align: center;
 }
 
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem;
+    height: 2rem;
+    width: min(920px, 95%);
+    color: rgb(197, 232, 255);
+    font-family: monospace;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1;
+    opacity: 0.9;
+}
+
+.divider::before,
 .divider::after {
     content: "";
-    position: absolute;
-    top: 50%;
-    right: 0;
-    left: 0;
-    height: 1px;
-    background-color: currentColor;
+    flex: 1;
+    height: 2px;
     opacity: 0.6;
 }
 
-.return-icon {
-    margin-left: 65%;
-    margin-right: 5%;
-    margin-bottom: 3%;
+.divider::before { background: linear-gradient(to right, transparent, currentColor); }
+.divider::after { background: linear-gradient(to left, transparent, currentColor); }
+
+.research-page {
+    box-sizing: border-box;
+    width: min(920px, calc(100% - 2.5rem));
+    margin: 0 auto;
+    padding: 1.5rem 0 3rem;
 }
 
-.return-icon:hover {
-    transform: translateY(-5px);
+.section-count,
+.publication-meta,
+.presentation-meta {
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 0.035em;
 }
 
-@media only screen and (max-width: 200px) {
-    img {
-    width: 25%;
-    object-fit: cover;
+.section-heading h2,
+.publication-card h3,
+.presentation-card h3 {
+    font-family: 'Hanken Grotesk', sans-serif;
+}
+
+.research-section + .research-section {
+    margin-top: clamp(3.5rem, 8vw, 6rem);
+}
+
+.section-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid rgba(197, 232, 255, 0.24);
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: rgb(197, 232, 255);
+    font-size: clamp(1.35rem, 3vw, 1.8rem);
+    letter-spacing: -0.02em;
+}
+
+.section-count {
+    flex: 0 0 auto;
+    color: rgb(117, 186, 251);
+    font-size: 0.7rem;
+    white-space: nowrap;
+}
+
+.publication-list,
+.presentation-list {
+    display: grid;
+    gap: 0.8rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: research-item;
+}
+
+.publication-card,
+.presentation-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(197, 232, 255, 0.16);
+    border-radius: 10px;
+    background: linear-gradient(160deg, rgba(34, 52, 66, 0.92), rgba(24, 38, 49, 0.96));
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease, background 180ms ease;
+}
+
+.publication-card::before,
+.presentation-card::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 2px;
+    background: rgba(70, 175, 245, 0.45);
+    content: "";
+    transition: background 180ms ease, box-shadow 180ms ease;
+}
+
+.publication-card:hover,
+.publication-card:focus-within,
+.presentation-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(70, 175, 245, 0.75);
+    background: linear-gradient(160deg, rgba(39, 61, 78, 0.98), rgba(26, 44, 58, 0.98));
+    box-shadow: 0 8px 20px rgba(70, 175, 245, 0.16);
+}
+
+.publication-card:hover::before,
+.publication-card:focus-within::before,
+.presentation-card:hover::before {
+    background: rgb(70, 175, 245);
+    box-shadow: 0 0 14px rgba(70, 175, 245, 0.65);
+}
+
+.publication-link {
+    display: block;
+    height: 100%;
+    padding: 1.25rem 1.4rem 1.3rem 1.55rem;
+    color: #f4faff;
+    text-decoration: none;
+}
+
+.publication-link:focus-visible {
+    outline: 2px solid rgb(117, 186, 251);
+    outline-offset: 4px;
+}
+
+.publication-card h3,
+.presentation-card h3 {
+    margin: 0;
+    color: #f4faff;
+    font-size: clamp(1.02rem, 2vw, 1.16rem);
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.publication-card:hover h3,
+.publication-card:focus-within h3 {
+    color: rgb(197, 232, 255);
+}
+
+.publication-meta,
+.presentation-meta {
+    margin: 0.65rem 0 0;
+    color: rgb(117, 186, 251);
+    font-size: 0.73rem;
+    line-height: 1.6;
+}
+
+.publication-meta span,
+.presentation-meta span {
+    padding: 0 0.22rem;
+    color: rgb(70, 175, 245);
+}
+
+.presentation-card {
+    padding: 1.25rem 1.4rem 1.3rem 1.55rem;
+}
+
+@media (max-width: 600px) {
+    .research-page {
+        width: min(100% - 1.5rem, 920px);
+        padding-top: 0.75rem;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+
+    .publication-link,
+    .presentation-card {
+        padding: 1rem 1rem 1.05rem 1.2rem;
+    }
+
+    .publication-meta,
+    .presentation-meta {
+        font-size: 0.68rem;
+    }
+}
+
+@media (min-width: 769px) {
+    .title { margin-top: clamp(2.5rem, 4.5vw, 3.75rem); }
+}
+
+@media (max-width: 768px) {
+    .title { margin-top: 1.1rem; margin-bottom: 0.25rem; }
+    .divider { height: 1.65rem; }
+    h3.cntr-txt { margin-top: 0.25rem; margin-bottom: 0.45rem; font-size: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 }

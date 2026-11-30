@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="DatSci css style.css" />
     <link rel="stylesheet" href="nav-morph.css" />
     <link rel="stylesheet" href="secondary-navbar.css" />
+    <link rel="stylesheet" href="chat-widget.css" />
 </head>
 <body>
     <header class="site-header">
@@ -29,9 +30,7 @@
             <div class="nav-and-actions" id="mobile-navigation">
                 <nav id="navbar">
                     <ul>
-                        <li>
-                            <a class="nav-link" href="https://github.com/EsteBot" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
-                        </li>
+                        
                         <li>
                             <a class="nav-link" href="ResumePage.html" aria-label="Resume">Resume</a>
                         </li>
@@ -56,6 +55,25 @@
             <button id="ai-chat-button" class="header-chat-btn" onclick="toggleChat()">Ask Este <span class="chat-button-icon" aria-hidden="true">☣︎</span> Bot</button>
         </div>
     </header>
+    <!-- AI Chat Drawer Container -->
+    <div id="ai-widget-container">
+        <div id="ai-chat-box" style="display: none;">
+            <div id="ai-chat-header">
+                <strong>Portfolio AI Assistant</strong>
+                <button onclick="toggleChat()" class="close-chat">✕</button>
+            </div>
+            <div id="ai-chat-window">
+                <div class="chat-msg bot-msg">
+                    Hi! Tell me what role or technical requirement you're hiring for, and I'll point you to relevant projects on Esteban's site.
+                </div>
+            </div>
+            <div id="ai-chat-input-area">
+                <input type="text" id="ai-chat-input" placeholder="e.g., Which projects use SQL?" onkeydown="if(event.key === 'Enter') askAI()" />
+                <button id="ai-chat-send" onclick="askAI()">Send</button>
+            </div>
+        </div>
+    </div>
+
   <h1 class="title">Welcome to my Data Science page!</h1>
   <div class="divider" aria-hidden="true"></div>
   <p class="cntr-txt">Check out some of my data analysis and vizualization projects</p>
@@ -602,16 +620,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
     <script src="nav-morph.js"></script>
+    <script src="chat-widget.js"></script>
     <script src="secondary-navbar.js"></script>
 </body>
-<div class="return-icon">
-    <a href="index.html">
-      <img
-        src="https://1drv.ms/i/s!ArWyPNkF5S-foaFRS7NmX5PhB36xhQ?embed=1&width=512&height=512"
-        alt="home profile logo"
-        loading="eager"
-        class="logo-img"
-        width="100px">
-    </a>
-</div>
 </html>

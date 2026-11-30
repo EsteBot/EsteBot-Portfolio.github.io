@@ -30,9 +30,7 @@
             <div class="nav-and-actions" id="mobile-navigation">
                 <nav id="navbar">
                     <ul>
-                        <li>
-                            <a class="nav-link" href="https://github.com/EsteBot" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
-                        </li>
+                        
                         <li>
                             <a class="nav-link" href="ResumePage.html" aria-label="Resume">Resume</a>
                         </li>
@@ -57,112 +55,200 @@
             <button id="ai-chat-button" class="header-chat-btn" onclick="toggleChat()">Ask Este <span class="chat-button-icon" aria-hidden="true">☣︎</span> Bot</button>
         </div>
     </header>
-<h1 class="title">My Coding Journey</h1>
-    <div class="divider" aria-hidden="true"></div>
-    <h3 class="cntr-txt">The challenges along my coding path</h3>
-    <div class="main-container">
-      <div class="timeline">
-        <div class="timeline-year">2020</div>
-        <div class="timeline-year">2021</div>
-        <div class="timeline-year">2022</div>
-        <div class="timeline-year">2023</div>
-        <div class="timeline-year">2024</div>
-        <div class="timeline-year">2025</div>
+
+<main class="systems-page">
+  <h1 class="title">My Coding Journey</h1>
+  <div class="divider">e.path ∑dx</div>
+  <h3 class="cntr-txt">There is no destination, just a journey.</h3>
+  <div class="systems-layout">
+    <section class="topology" aria-label="Branching coding journey system map">
+      <svg class="circuit-lines" id="circuit-svg" aria-hidden="true"></svg>
+        <g class="circuit-base">
+          <path data-nodes="01,02" d="M250 110 V180 H500 V110" />
+          <path data-nodes="02,03" d="M500 180 V255 H165 V330" />
+          <path data-nodes="02,04" d="M500 180 V330" />
+          <path data-nodes="02,06" d="M500 180 V255 H835 V330" />
+          <path data-nodes="03,05" d="M165 420 V590" />
+          <path data-nodes="06,07" d="M835 420 V590" />
+          <path data-nodes="05,08" d="M165 680 V750 H500 V820" />
+          <path data-nodes="04,08" d="M500 420 V820" />
+          <path data-nodes="07,08" d="M835 680 V750 H500 V820" />
+          <path data-nodes="08,09" d="M500 900 V960" />
+        </g>
+      </svg>
+      <div class="topology-trunk">
+        <button class="map-node" type="button" data-node="01" aria-pressed="true"><span class="map-node-id">NODE_01 <small>2020</small></span><strong>Behavioral Chambers</strong><span class="node-flow">Custom Experiment Protocol <b>→</b> MedStateCode</span><span class="map-tags"><i>MedStateCode</i><i>Behavioral Chambers</i></span></button>
+        <button class="map-node" type="button" data-node="02" aria-pressed="false"><span class="map-node-id">NODE_02 <small>2021</small></span><strong>Core Language Jump</strong><span class="node-flow">Intractable Lab Bottlenecks <b>→</b> Python 3</span><span class="map-tags"><i>Python 3</i><i>Scientific Computing</i></span></button>
       </div>
-      <div class="content-container">
-        <div class="events">
-          <div class="event event-blue event-1">
-            <div class="content" onclick="toggleDetails(this)">To Code or Bust</div>
-            <div class="details hidden">
-              Our laboratory wanted to design a new animal behavioral experiment.
-              This required using animal behavior recording chambers, which necessitated learning and
-              mastering the MedStateCode programming language independently. Overcoming this challenge is
-              when I initially discovered the power of coding and programming.
-            </div>
-          </div>
-          <div class="event event-blue event-2">
-            <div class="content" onclick="toggleDetails(this)">On to Python</div>
-            <div class="details hidden">
-              Empowered by my initial success with programming, I decided to learn the versatile Python language.
-              Eager to apply this tool, I explored how it could advance our scientific goals. Before long,
-              I was providing solutions to previously intractable problems.
-            </div>
-          </div>
-          <div class="event event-blue event-3">
-            <div class="content" onclick="toggleDetails(this)">The Program Stands Alone</div>
-            <div class="details hidden">
-              Wanting to share these solutions presented the challenge of enabling colleagues to use these
-              programs for their projects. This led me to learn how to construct and design GUI applications.
-              My efforts culminated in creating many PySimpleGUI and Tkinter standalone executable programs,
-              complete with intuitive user interfaces for non-technical lab members.
-            </div>
-          </div>
-          <div class="event event-blue event-4">
-            <div class="content" onclick="toggleDetails(this)">Putting the Squeeze on Data with Python</div>
-            <div class="details hidden">
-              Recognizing Python's potential for task automation, I set out to address the tedious data collection and
-              entry issues plaguing our data-dependent lab. This led to the creation of numerous automation programs,
-              saving countless hours of data aggregation and processing time.
-            </div>
-          </div>
-          <div class="event event-blue event-5">
-            <div class="content" onclick="toggleDetails(this)">Snakes on a Phone!</div>
-            <div class="details hidden">
-              In an effort to provide mobile solutions for lab members, I tackled a new challenge.
-              Many routine lab tasks require precise calculations and are prone to errors,
-              such as drug dosing or converting between different chemical solution percentages.
-              To address these issues, I created sharable mobile applications using the Kivy framework,
-              allowing lab members to perform these calculations in the field, ensuring speedy and accurate results.
-            </div>
-          </div>
-          <div class="event event-blue event-6">
-            <div class="content" onclick="toggleDetails(this)">Bio Science to Data Science</div>
-            <div class="details hidden">
-              Although automating data collection and calculations saved much time,
-              there was another side of Python uniquely suited to scientific endeavors:
-              statistical analysis and data visualization. To harness Python's strength in this realm,
-              I began learning critical frameworks such as Pandas, Numpy, and Matplotlib.
-              As I became proficient in data manipulation and visualization,
-              I unlocked new insights and efficiencies for our lab.
-            </div>
-          </div>
-          <div class="event event-blue event-7">
-            <div class="content" onclick="toggleDetails(this)">Shedding the Self-Taught</div>
-            <div class="details hidden">
-              While my initial Python learning was self-directed,
-              I recognized the value of structured learning and formal recognition.
-              I began supplementing my independent study with online courses and
-              pursuing relevant certifications to solidify my knowledge and demonstrate my skills.
-              This included learning from platforms like FreeCodeCamp, Codecademy, and Coursera.
-            </div>
-          </div>
-          <div class="event event-blue event-8">
-            <div class="content" onclick="toggleDetails(this)">More Tools More Problems Solved</div>
-            <div class="details hidden">
-              Expanding my data science skill set, I've continued learning visualization tools
-              such as Tableau, Streamlit, and R. Additionally,
-              I've begun exploring machine learning theory and building prediction models.
-            </div>
-          </div>
-          <div class="event event-blue event-9">
-            <div class="content" onclick="toggleDetails(this)">Is Your Organization Next!?</div>
-            <div class="details hidden">
-              I am eager to bring my technical expertise, scientific mindset,
-              and curiosity to the problems your team is aiming to solve.
-            </div>
-          </div>
-        </div>
+      <div class="branch-label">PARALLEL SYSTEMS</div>
+      <div class="branch-grid">
+        <section class="branch branch-a"><h2><span>BRANCH A</span> UX &amp; Lab Tools</h2>
+          <button class="map-node" type="button" data-node="03" aria-pressed="false"><span class="map-node-id">NODE_03 <small>2021–2022</small></span><strong>Non-Technical Lab UX</strong><span class="node-flow">CLI Friction for Colleagues <b>→</b> Standalone GUIs</span><span class="map-tags"><i>PySimpleGUI</i><i>Tkinter</i></span></button>
+          <button class="map-node" type="button" data-node="05" aria-pressed="false"><span class="map-node-id">NODE_05 <small>2023</small></span><strong>Field Calculations</strong><span class="node-flow">Error-Prone Dosing Math <b>→</b> Kivy Mobile Apps</span><span class="map-tags"><i>Kivy</i><i>Mobile Dev</i></span></button>
+        </section>
+        <section class="branch branch-b"><h2><span>BRANCH B</span> Automation</h2>
+          <button class="map-node" type="button" data-node="04" aria-pressed="false"><span class="map-node-id">NODE_04 <small>2022</small></span><strong>Repetitive Data Entry</strong><span class="node-flow">Manual Aggregation Drag <b>→</b> Python Automation</span><span class="map-tags"><i>Python</i><i>ETL</i></span></button>
+        </section>
+        <section class="branch branch-c"><h2><span>BRANCH C</span> Data &amp; Rigor</h2>
+          <button class="map-node" type="button" data-node="06" aria-pressed="false"><span class="map-node-id">NODE_06 <small>2023–2024</small></span><strong>Statistical Insight</strong><span class="node-flow">Raw Experimental Logs <b>→</b> Pandas &amp; NumPy</span><span class="map-tags"><i>Pandas</i><i>NumPy</i></span></button>
+          <button class="map-node" type="button" data-node="07" aria-pressed="false"><span class="map-node-id">NODE_07 <small>2024</small></span><strong>Structured Mastery</strong><span class="node-flow">Self-Taught Gaps <b>→</b> Verified Certifications</span><span class="map-tags"><i>Coursera</i><i>FreeCodeCamp</i></span></button>
+        </section>
       </div>
-    </div>
-    <div class="return-icon">
-      <a href="index.html"><img
-            src="https://1drv.ms/i/s!ArWyPNkF5S-foaFRS7NmX5PhB36xhQ?embed=1&width=512&height=512"
-            alt="home profile logo"
-            loading="eager"
-            class="logo-img"
-            width="100px">
-      </a></div>
+      <div class="branch-pills" aria-label="System branches"><span>Branch A: UX</span><span>Branch B: Automation</span><span>Branch C: Data</span></div>
+      <div class="convergence-label">CONVERGENCE / SHARED CAPABILITIES</div>
+      <div class="topology-convergence">
+        <button class="map-node" type="button" data-node="08" aria-pressed="false"><span class="map-node-id">NODE_08 <small>2024–2025</small></span><strong>Interactive Analytics &amp; ML</strong><span class="node-flow">Static Analysis <b>→</b> ML Models &amp; Streamlit</span><span class="map-tags"><i>Streamlit</i><i>Machine Learning</i></span></button>
+        <button class="map-node endpoint-node" type="button" data-node="09" aria-pressed="false"><span class="map-node-id">NODE_09 <small>NOW / ACTIVE ENDPOINT</small></span><strong>Active Endpoint</strong><span class="node-flow">Your Team's Next Problem <b>→</b> Let's Build It</span><span class="map-tags"><i>Data Science</i><i>Problem Solving</i></span></button>
+      </div>
+    </section>
+    <aside class="node-inspector" aria-live="polite" aria-labelledby="inspector-heading">
+      <div class="inspector-topline"><span>NODE INSPECTOR</span><span class="inspector-live"><i></i> LINK ACTIVE</span></div>
+      <div id="inspector-content"></div>
+    </aside>
   </div>
+</main>
+<script>
+(() => {
+  const nodes = {
+    '01': { year:'2020', title:'To Code or Bust', stack:['MedStateCode','Behavioral Chambers'], story:'Our laboratory wanted to design a new animal behavioral experiment. This required using animal behavior recording chambers, which necessitated learning and mastering the MedStateCode programming language independently. Overcoming this challenge is when I initially discovered the power of coding and programming.', egg:'init_spark: true // first time realizing hardware listens if you speak its language' },
+    '02': { year:'2021', title:'On to Python', stack:['Python 3','Scientific Computing'], story:'Empowered by my initial success with programming, I decided to learn the versatile Python language. Eager to apply this tool, I explored how it could advance our scientific goals. Before long, I was providing solutions to previously intractable problems.', egg:'import antigravity // never looked back' },
+    '03': { year:'2021–2022', title:'The Program Stands Alone', stack:['PySimpleGUI','Tkinter','Executables'], story:'Wanting to share these solutions presented the challenge of enabling colleagues to use these programs for their projects. This led me to learn how to construct and design GUI applications. My efforts culminated in creating many PySimpleGUI and Tkinter standalone executable programs, complete with intuitive user interfaces for non-technical lab members.', egg:'deployment: "double-click the .exe, no terminal required"' },
+    '04': { year:'2022', title:'Putting the Squeeze on Data with Python', stack:['Python','Task Automation','ETL'], story:"Recognizing Python's potential for task automation, I set out to address the tedious data collection and entry issues plaguing our data-dependent lab. This led to the creation of numerous automation programs, saving countless hours of data aggregation and processing time.", egg:'hours_saved: >9000 // manual copy-pasting deprecated' },
+    '05': { year:'2023', title:'Snakes on a Phone!', stack:['Kivy','Mobile Dev','Lab Math'], story:'In an effort to provide mobile solutions for lab members, I tackled a new challenge. Many routine lab tasks require precise calculations and are prone to errors, such as drug dosing or converting between different chemical solution percentages. To address these issues, I created sharable mobile applications using the Kivy framework, allowing lab members to perform these calculations in the field, ensuring speedy and accurate results.', egg:'codename: "Snakes on a Phone" // zero Samuel L. Jackson cameos, 100% fewer dilution errors' },
+    '06': { year:'2023–2024', title:'Bio Science to Data Science', stack:['Pandas','NumPy','Matplotlib'], story:"Although automating data collection and calculations saved much time, there was another side of Python uniquely suited to scientific endeavors: statistical analysis and data visualization. To harness Python's strength in this realm, I began learning critical frameworks such as Pandas, Numpy, and Matplotlib. As I became proficient in data manipulation and visualization, I unlocked new insights and efficiencies for our lab.", egg:'df.dropna() // turning noisy biological signals into clean plots' },
+    '07': { year:'2024', title:'Shedding the Self-Taught', stack:['Coursera','FreeCodeCamp','Codecademy'], story:'While my initial Python learning was self-directed, I recognized the value of structured learning and formal recognition. I began supplementing my independent study with online courses and pursuing relevant certifications to solidify my knowledge and demonstrate my skills. This included learning from platforms like FreeCodeCamp, Codecademy, and Coursera.', egg:'self_taught_patch_v2.0: formal statistical & algorithmic rigor installed' },
+    '08': { year:'2024–2025', title:'More Tools More Problems Solved', stack:['Streamlit','Tableau','R','Machine Learning'], story:"Expanding my data science skill set, I've continued learning visualization tools such as Tableau, Streamlit, and R. Additionally, I've begun exploring machine learning theory and building prediction models.", egg:'convergence: UX + Automation + Stats = full-stack data science' },
+    '09': { year:'NOW', title:'Is Your Organization Next!?', stack:['Data Science','Python','Problem Solving'], story:'I am eager to bring my technical expertise, scientific mindset, and curiosity to the problems your team is aiming to solve.', egg:'endpoint: /contact // awaiting payload' }
+  };
+
+  const edges = [
+    ['01', '02', 'h'],
+    ['02', '03', 'split'],
+    ['02', '04', 'split'],
+    ['02', '06', 'split'],
+    ['03', '05', 'v'],
+    ['06', '07', 'v'],
+    ['05', '08', 'merge'],
+    ['04', '08', 'merge'],
+    ['07', '08', 'merge'],
+    ['08', '09', 'h']
+  ];
+
+  const topology = document.querySelector('.topology');
+  const svg = document.getElementById('circuit-svg');
+  const panel = document.getElementById('inspector-content');
+  const inspectorBox = document.querySelector('.node-inspector');
+  const cards = document.querySelectorAll('.map-node');
+  let activeId = '01';
+
+  function getBox(id) {
+    const el = document.querySelector(`.map-node[data-node="${id}"]`);
+    const topRect = topology.getBoundingClientRect();
+    const r = el.getBoundingClientRect();
+    return {
+      cx: r.left - topRect.left + r.width / 2,
+      cy: r.top - topRect.top + r.height / 2,
+      top: r.top - topRect.top,
+      bottom: r.bottom - topRect.top,
+      left: r.left - topRect.left,
+      right: r.right - topRect.left
+    };
+  }
+
+  function drawCircuits() {
+    if (!svg || window.innerWidth <= 900) return;
+    const w = topology.offsetWidth;
+    const h = topology.offsetHeight;
+    svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    svg.innerHTML = '';
+
+    const gBase = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    const gLit = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+
+    edges.forEach(([from, to, type]) => {
+      const a = getBox(from);
+      const b = getBox(to);
+      let d = '';
+      let p1 = [a.cx, a.bottom];
+      let p2 = [b.cx, b.top];
+
+      if (type === 'h') {
+        p1 = [a.right, a.cy];
+        p2 = [b.left, b.cy];
+        d = `M ${p1[0]} ${p1[1]} H ${p2[0]}`;
+      } else if (type === 'v') {
+        d = `M ${p1[0]} ${p1[1]} V ${p2[1]}`;
+      } else if (type === 'split') {
+        const midY = a.bottom + (b.top - a.bottom) * 0.45;
+        d = `M ${p1[0]} ${p1[1]} V ${midY} H ${p2[0]} V ${p2[1]}`;
+      } else if (type === 'merge') {
+        const midY = a.bottom + (b.top - a.bottom) * 0.55;
+        d = `M ${p1[0]} ${p1[1]} V ${midY} H ${p2[0]} V ${p2[1]}`;
+      }
+
+      const isLit = from === activeId || to === activeId;
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d', d);
+      if (isLit) path.classList.add('is-lit');
+
+      [p1, p2].forEach(([cx, cy]) => {
+        const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+        dot.setAttribute('cx', cx);
+        dot.setAttribute('cy', cy);
+        dot.setAttribute('r', isLit ? '3.5' : '2.5');
+        if (isLit) dot.classList.add('is-lit');
+        (isLit ? gLit : gBase).appendChild(dot);
+      });
+
+      (isLit ? gLit : gBase).appendChild(path);
+    });
+
+    svg.append(gBase, gLit);
+  }
+
+  function selectNode(id, userTriggered = false) {
+    activeId = id;
+    const node = nodes[id];
+    cards.forEach(card => {
+      const selected = card.dataset.node === id;
+      card.classList.toggle('is-selected', selected);
+      card.setAttribute('aria-pressed', String(selected));
+    });
+
+    panel.replaceChildren();
+    const idLine = document.createElement('p'); idLine.className = 'inspector-id'; idLine.textContent = `NODE_${id} // ${node.year}`;
+    const title = document.createElement('h2'); title.id = 'inspector-heading'; title.textContent = node.title;
+    const stackLabel = document.createElement('h3'); stackLabel.textContent = 'TECH STACK';
+    const stack = document.createElement('div'); stack.className = 'inspector-stack';
+    node.stack.forEach(tag => { const pill = document.createElement('span'); pill.textContent = tag; stack.append(pill); });
+    const storyLabel = document.createElement('h3'); storyLabel.textContent = 'FULL STORY';
+    const story = document.createElement('p'); story.className = 'inspector-story'; story.textContent = node.story;
+    const egg = document.createElement('p'); egg.className = 'inspector-egg'; egg.textContent = node.egg;
+    panel.append(idLine, title, stackLabel, stack, storyLabel, story);
+    if (id === '09') {
+      const link = document.createElement('a');
+      link.className = 'inspector-cta';
+      link.href = 'ContactPage.html';
+      link.textContent = 'Open contact endpoint';
+      panel.append(link);
+    }
+    panel.append(egg);
+
+    drawCircuits();
+
+    if (userTriggered && window.innerWidth <= 900 && inspectorBox) {
+      inspectorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  cards.forEach(card => card.addEventListener('click', () => selectNode(card.dataset.node, true)));
+  window.addEventListener('resize', drawCircuits);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(drawCircuits);
+  }
+  selectNode('01', false);
+})();
+</script>
     <script src="nav-morph.js"></script>
     <script src="secondary-navbar.js"></script>
 </body>

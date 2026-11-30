@@ -8,8 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 <link rel="stylesheet" href="ResumePage.css" />
     <link rel="stylesheet" href="nav-morph.css" />
     <link rel="stylesheet" href="secondary-navbar.css" />
@@ -32,9 +30,6 @@
             <div class="nav-and-actions" id="mobile-navigation">
                 <nav id="navbar">
                     <ul>
-                        <li>
-                            <a class="nav-link" href="https://github.com/EsteBot" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
-                        </li>
                         <li>
                             <a class="nav-link" aria-current="page" href="ResumePage.html" aria-label="Resume">Resume</a>
                         </li>
@@ -59,204 +54,72 @@
             <button id="ai-chat-button" class="header-chat-btn" onclick="toggleChat()">Ask Este <span class="chat-button-icon" aria-hidden="true">☣︎</span> Bot</button>
         </div>
     </header>
-    <div class="card">
-        <div class="columns">
-            <div class="column">
-                <h1 class="title">Esteban Loetz</h1>
-                <h3 class="headline-txt">Data Analytics | Automation | ETL Processes</h3>
-                <h3 class="section-title">CONTACT</h3>
-                <div class="icon-text">
-                    <i class="material-icons">location_on</i>
-                    <a href="https://www.google.com/maps/place/Longmont,+CO" target="_blank" rel="noopener noreferrer">
-                        Longmont, CO
-                    </a>
-                </div>
-                <div class="icon-text">
-                    <i class="material-icons">phone</i>
-                    <a href="tel:+13035480325">(303) 548-0325</a>
-                </div>
-                <div class="icon-text">
-                    <i class="material-icons">email</i>
-                    <a href="mailto:estestyle@gmail.com">estestyle@gmail.com</a>
-                </div>
-                <div class="icon-text">
-                    <i class="material-icons">language</i>
-                    <a href="https://estestyle.com/">estestyle.com</a>
-                </div>
-                <div class="icon-text">
-                    <i class="fa-brands fa-linkedin" style="font-size: 24px;"></i>
-                    <a href="https://www.linkedin.com/in/estestyle/">linkedin.com/in/estestyle</a>
-                </div>
-                <div class="icon-text">
-                    <i class="fa-brands fa-github" style="font-size: 24px;"></i>
-                    <a href="https://github.com/EsteBot">github.com/EsteBot</a>
-                </div>
-                <h3 class="section-title">EDUCATION & CERTIFICATIONS</h3>
-                <h3 class="subheader-txt">University of Colorado – Boulder</h3>
-                <p class="edu-txt">B.A. Molecular, Cellular, & Developmental Biology (2012)</p>
-                <h3 class="subheader-txt">Coursera</h3>
-                <ul>
-                    <li>Google Data Analytics Professional Certificate</li>
-                </ul>
-                <h3 class="subheader-txt">freeCodeCamp</h3>
-                <ul>
-                    <li>Data Analysis with Python Certification</li>
-                    <li>Responsive Web Design Certification</li>
-                </ul>
-                <h3 class="section-title">TECHNICAL SKILLS</h3>
-                    <div class="skills-group">
-                        <p><strong>Languages & Analysis:</strong> Python, SQL, Pandas, Matplotlib, Jupyter</p>
-                        <p><strong>App Development & BI:</strong> Streamlit, Tableau, Interactive Dashboards, Excel/Sheets</p>
-                        <p><strong>AI & Productivity:</strong> Gemini / LLM Integration, LangChain, AI-Assisted Development, Prompt Engineering</p>
-                    </div>
-            </div>
-            <div class="column work-experience-column">
-                <h3 class="section-title">WORK EXPERIENCE</h3>
-                <h3 class="subheader-txt">Hotel Operations & Automations Specialist</h3>
-                <h3>Best Western | 2025 – 2026</h3>
-                <ul>
-                    <li><strong>Housekeeping Live Dashboard (Python, Streamlit, Pandas, Google Sheets):</strong>
-                        Built real-time multi-device tracking app; 
-                        digitized PMS data via dynamic ETL pipeline to sync room turnover across departments.</li>
-                    <li><strong>Hotel Intelligence Assistant & Analytics App (Python, Streamlit, LangChain, Gemini 2.0, SQLite, Altair):</strong>
-                        Engineered an AI-driven SQL analytics dashboard using Gemini 2.0 LLMs to 
-                        query relational PMS database metrics via natural language, featuring dynamic trend visualization, 
-                        automated data aggregation, and real-time KPI tracking.</li>
-                    <li><strong>PMS ETL Pipeline & Revenue Analytics Platform (Python, Pandas, Streamlit, Plotly, OpenPyXL):</strong>
-                        Designed Python ETL scripts and custom Streamlit web applications to process raw Visual Matrix PMS files, 
-                        automating time-series revenue tracking, automated guest management triggers, dynamic KPI dashboards, 
-                        and Excel export workflows.</li>
-                </ul>
-                <h3 class="subheader-txt">Experimental Research Professional</h3>
-                <h3>University of Colorado Denver Behavioral Neuroscience Laboratories | 2015 – 2024</h3>
-                <ul>
-                    <li><strong>Optogenetic & Chemogenetic Implementation:</strong>
-                        Pioneered chemogenetic techniques and launched optogenetic protocols at CU Denver, 
-                        expanding research capabilities for advanced neural circuit analysis.</li>
-                    <li><strong>Hardware Control & Automation:</strong>
-                        Taught myself MedState code to program Med Associate operant behavior hardware, 
-                        automating drug schedule delivery and managing high-volume data collection.</li>
-                    <li><strong>Scientific Data Pipeline & App Development:</strong>
-                        Applied Python data manipulation libraries (Pandas, NumPy, Matplotlib) 
-                        to replace legacy data processing methods, constructing standalone GUI and 
-                        mobile applications that eliminated data entry errors and enabled rapid statistical analysis.</li>
-                </ul>
-                <h3 class="subheader-txt">Professional Research Assistant</h3>
-                <h3>University of Colorado Boulder Institute for Behavioral Genetics | 2012 – 2015</h3>
-                <ul>
-                    <li><strong>Genotyping & Molecular Analysis:</strong>
-                        Determined genotypes of multiple mouse strains using PCR, gel electrophoresis, 
-                        and molecular imaging to ensure genetic profiling integrity.</li>
-                    <li><strong>Database Management & Auditing:</strong>
-                        Managed and streamlined a multi-lab animal database for a pathogen-specific facility, 
-                        conducting ongoing census audits and cross-referencing inventories to resolve discrepancies.</li>
-                    <li><strong>Precision Instrumentation:</strong>
-                        Operated micro-sampling systems and executed quantification protocols to maintain high-quality experimental data collection.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <div class="card">
-        <div class="columns">
-            <div class="column">
-                <h3 class="section-title">CORE COMPETENCIES</h3>
-                <h3 class="subheader-txt">Management</h3>
-                <ul>
-                    <li><strong>Project Coordination:</strong>
-                        Collaborated with multiple Principal Investigators to manage overlapping projects,
-                        aligning diverse teams with experimental objectives and varied timelines.</li>
-                    <li><strong>Operational Oversight:</strong>
-                        Coordinated inventory management and ensured regulatory compliance across experimental endeavors,
-                        facilitating smooth and efficient project execution.</li>
-                </ul>
-                <h3 class="subheader-txt">Communication</h3>
-                <ul>
-                    <li><strong>Research Presentations:</strong>
-                        Delivered clear and engaging oral presentations of research findings to academic peers,
-                        colleagues, and public audiences, including at major neuroscience conventions like the Society for Neuroscience.</li>
-                    <li><strong>Scholarly Publishing:</strong>
-                        Co-authored peer-reviewed papers across various scientific domains,
-                        effectively translating complex data insights into accessible language.</li>
-                </ul>
-                <h3 class="subheader-txt">Leadership</h3>
-                <ul>
-                    <li><strong>Mentorship & Training:</strong>
-                        Continuously mentored undergraduate students, researchers, and post-doctoral fellows,
-                        enhancing team skills and fostering professional growth.</li>
-                    <li><strong>Guidance:</strong>
-                        Provided leadership and guidance on professional conduct for newcomers.</li>
-                </ul>
-                <h3 class="subheader-txt">Collaboration</h3>
-                <ul>
-                    <li><strong>Fostered Collaborative Environment:</strong>
-                        Worked closely with a multidisciplinary team and contributed to experimental designs
-                        that informed broader research objectives.</li>
-                    <li><strong>Spearheaded Multidisciplinary Initiatives:</strong>
-                        coordinated cross-disciplinary projects to meet shared research goals.</li>
-                </ul>
-            </div>
-            <div class="column">
-                <h3 class="section-title">SELECTED PROJECTS</h3>
-                <h3 class="subheader-txt">Hotel Revenue Intelligence Dashboard With AI Query System</h3>
-                <ul>
-                    <li>Built automated data pipeline with SQLite database storing hourly snapshots of hotel metrics, 
-                        eliminating 2-3 hours of daily manual aggregation</li>
-                    <li>Created dynamic KPI dashboard tracking 8+ critical metrics (occupancy rates, ADR, RevPAR, 
-                        sold-out pressure) withcustomizable date ranges and time-scale views</li>
-                    <li>Integrated Google's Gemini LLM with LangChain enabling plain-English queries 
-                        (e.g., "Which month had highest arrivals?") that automatically generate SQL and visualize trends</li>
-                    <li>Delivered production web-based dashboard reducing analysis time from hours to seconds 
-                        while democratizing data access for non-technical staff</li>
-                </ul>
-                <h3 class="subheader-txt">Golf Weather Planner with Real-Time Data</h3>
-                <ul>
-                    <li>Developed a dynamic web application using the Tomorrow.io API 
-                        to provide real-time weather insights tailored for golfers.</li>
-                    <li>Enabled users to customize "golfable" parameters, 
-                        including minimum temperature, maximum wind speed, and precipitation limits.</li>
-                    <li>Designed a dashboard to display metrics such as temperature differences, 
-                        wind variance, and precipitation likelihood, along with total golfable hours.</li>
-                    <li>Created interactive visualizations using Matplotlib, 
-                        highlighting optimal golfing windows throughout the day and the next four days.</li>
-                    <li>Delivered an intuitive, data-driven solution to inform ideal golfing conditions, 
-                        enhancing planning and decision-making for users.</li>
-                </ul>
-                <h3 class="subheader-txt">Automated Wheel Running Data Analysis Tool</h3>
-                <ul>
-                    <li>Developed a Python-based application with a user-friendly interface to
-                        analyze millions of data points from running wheel experiments logged in Excel files.</li>
-                    <li>Automated identification of valid running bouts (≥3 revolutions/min) and
-                        categorized activity by light and dark phases, significantly reducing manual processing time.</li>
-                    <li>Consolidated raw data into a summary sheet with detailed metrics,
-                        ensuring efficient data organization and accuracy.</li>
-                    <li>Enabled users to generate phase-specific bar graph visualizations,
-                        providing actionable insights into exercise behavior and activity patterns.</li>
-                    <li>Delivered a robust, scalable solution that streamlined workflow,
-                        accomplishing tasks in seconds that previously required hours.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-        <div class="button-container1">
-            <a href="https://onedrive.live.com/download?cid=9f2fe505d93cb2b5&id=9F2FE505D93CB2B5!see6ff5a555244f7a9b2fe4e752a2357c&resid=9F2FE505D93CB2B5!see6ff5a555244f7a9b2fe4e752a2357c&ithint=file,docx&download=1&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy85ZjJmZTUwNWQ5M2NiMmI1L0lRU2w5V191SkZWNlQ1c3Y1T2RTb2pWOEFTOGROQzhJVWdyZncwU1l3YnJ0M05J&wdo=2"download>
-                <button class="resume-download-btn">Download Resume Word Doc</button>
-            </a>
-        </div>
-        <div class="button-container2">
-            <a href="https://onedrive.live.com/download?cid=9f2fe505d93cb2b5&id=9F2FE505D93CB2B5!se06934084b3f4b438de7e4a9ac3357de&resid=9F2FE505D93CB2B5!se06934084b3f4b438de7e4a9ac3357de&ithint=file,pdf&download=1&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy85ZjJmZTUwNWQ5M2NiMmI1L0lRUUlOR25nUDB0RFM0M241S21zTTFmZUFaQTMwbTV6d184T0FONnppSWU4OXNB"download>
-                <button class="resume-download-btn">Download Resume PDF Doc</button>
-            </a>
-        <div class="return-icon">
-            <a href="index.html"><img
-                src="https://1drv.ms/i/s!ArWyPNkF5S-foaFRS7NmX5PhB36xhQ?embed=1&width=512&height=512"
-                alt="home profile logo"
-                loading="eager"
-                class="logo-img"
-                width="100px">
-            </a>
-        </div>
-    </div>
+    <main class="resume-page">
+        <h1 class="title">Resume</h1>
+        <div class="divider">e.info ( )</div>
+        <h3 class="cntr-txt">Experience is the name we give our earned perspective</h3>
 
+        <article class="resume-sheet">
+            <h1>Esteban Loetz</h1>
+            <p class="resume-subtitle">Data Analytics | Python &amp; SQL ETL | Operational Data Automation</p>
+            <p class="resume-contact">
+                <a href="tel:+13035480325">(303) 548-0325</a> &bull;
+                <a href="mailto:estestyle@gmail.com">estestyle@gmail.com</a> &bull;
+                <a href="https://estestyle.com/" target="_blank" rel="noopener noreferrer">estestyle.com</a> &bull;
+                <a href="https://www.linkedin.com/in/estestyle/" target="_blank" rel="noopener noreferrer">linkedin.com/in/estestyle</a> &bull;
+                <a href="https://github.com/EsteBot" target="_blank" rel="noopener noreferrer">github.com/EsteBot</a>
+            </p>
+
+            <h2>Professional Profile</h2>
+            <p>Data Analytics and Automation Specialist with 10+ years of experience combining scientific research, high-volume time-series processing, and custom ETL pipeline design. Skilled in Python, SQL, Streamlit, and LLM integrations (LangChain/Gemini) to build tools that eliminate manual reporting and aggregation.</p>
+
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Languages &amp; Analysis:</strong> Python, SQL, Data Cleaning, Time-Series Processing, Statistical Analysis</li>
+                <li><strong>Data Engineering &amp; Databases:</strong> ETL Pipelines, Data Validation, SQLite, Data Preparation, Excel, Automation</li>
+                <li><strong>Visualization &amp; BI:</strong> Streamlit, Tableau, Plotly, Altair, Interactive Dashboards, KPI Reporting</li>
+                <li><strong>AI &amp; Productivity:</strong> Gemini / LLM Integration, LangChain, AI-Assisted Development, Prompt Engineering</li>
+            </ul>
+
+            <h2>Professional Experience</h2>
+            <h3>Hotel Operations &amp; Automations Specialist | 2025 – 2026 | Best Western</h3>
+            <ul>
+                <li>Engineered Python ETL pipelines and custom Streamlit applications to automate revenue, occupancy, and housekeeping tracking, reducing daily manual reporting workload.</li>
+                <li>Built an AI-assisted SQL analytics dashboard utilizing LangChain, Gemini LLM, SQLite, and Altair to enable natural-language metric querying.</li>
+                <li>Digitized property operations across departments by developing a real-time, multi-device dashboard backed by Google Sheets and Pandas.</li>
+            </ul>
+
+            <h3>Experimental Research Professional | 2015 – 2024 | UC Denver Behavioral Neuroscience Labs</h3>
+            <ul>
+                <li>Modernized legacy workflows by writing Python scripts (Pandas, NumPy, Matplotlib) to automate high-volume time-series data collection and accelerate research reporting schedules.</li>
+                <li>Developed custom GUI and mobile applications to automate experimental data-processing tasks and eliminate manual data-entry errors.</li>
+                <li>Directed applied experimental design, database management, statistical analysis, and cross-functional technical communication.</li>
+            </ul>
+
+            <h2>Selected Data &amp; Automation Projects</h2>
+            <h3>Hotel Revenue Intelligence Dashboard with AI Query System</h3>
+            <ul>
+                <li>Built an automated ETL pipeline with a Gemini LLM natural-language interface to translate plain-English questions into SQL analytics queries.</li>
+            </ul>
+
+            <h3>Automated Time-Series Data Analysis Tool</h3>
+            <ul>
+                <li>Engineered a data-processing engine to clean and aggregate millions of raw time-series data points from nested spreadsheets into visual summaries.</li>
+            </ul>
+
+            <h2>Education &amp; Certifications</h2>
+            <ul>
+                <li><strong>B.A. Molecular, Cellular, &amp; Developmental Biology</strong> — University of Colorado Boulder (2012)</li>
+                <li><strong>Certifications:</strong> Google Data Analytics Professional (Coursera) | Data Analysis with Python (freeCodeCamp)</li>
+            </ul>
+        </article>
+
+        <nav class="resume-toolbar" aria-label="Resume actions">
+            <a class="toolbar-button" href="https://onedrive.live.com/download?cid=9f2fe505d93cb2b5&id=9F2FE505D93CB2B5!se06934084b3f4b438de7e4a9ac3357de&resid=9F2FE505D93CB2B5!se06934084b3f4b438de7e4a9ac3357de&ithint=file,pdf&download=1&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy85ZjJmZTUwNWQ5M2NiMmI1L0lRUUlOR25nUDB0RFM0M241S21zTTFmZUFaQTMwbTV6d184T0FONnppSWU4OXNB" download>Download PDF</a>
+            <a class="toolbar-button" href="https://onedrive.live.com/download?cid=9f2fe505d93cb2b5&id=9F2FE505D93CB2B5!see6ff5a555244f7a9b2fe4e752a2357c&resid=9F2FE505D93CB2B5!see6ff5a555244f7a9b2fe4e752a2357c&ithint=file,docx&download=1&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy85ZjJmZTUwNWQ5M2NiMmI1L0lRU2w5V191SkZWNlQ1c3Y1T2RTb2pWOEFTOGROQzhJVWdyZncwU1l3YnJ0M05J&wdo=2" download>Download Word (.docx)</a>
+            <button class="toolbar-button toolbar-button-print" type="button" onclick="window.print()">Print / Save PDF</button>
+        </nav>
+    </main>
     <script src="nav-morph.js"></script>
     <script src="secondary-navbar.js"></script>
 </html>

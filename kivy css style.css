@@ -142,6 +142,7 @@
 }
 
 body {
+    margin: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -291,15 +292,6 @@ p {
 .kivy-vid {
     height: auto; /* Max width of the video relative to its container */
     text-align: center;
-}
-
-.return-icon {
-    padding-top: 100px;
-    padding-bottom: 3%;
-}
-
-.return-icon:hover {
-    transform: translateY(-5px);
 }
 
 .p-spacing {

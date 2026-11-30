@@ -142,6 +142,7 @@
 }
 
 body {
+    margin: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -207,15 +208,6 @@ iframe {
 
 .streamlit-pro-link {
     margin-top: -2%;
-}
-
-.return-icon {
-    padding-top: 100px;
-    padding-bottom: 3%;
-}
-
-.return-icon:hover {
-    transform: translateY(-5px);
 }
 
 h3 {
