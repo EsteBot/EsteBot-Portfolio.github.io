@@ -74,17 +74,17 @@
         </div>
     </div>
 
-  <h1 class="cntr-txt">Welcome to my Tableau page!</h1>
-  <div class="title-divider" aria-hidden="true"></div>
-  <p class="subtitle cntr-txt">Interactive Dashboards & Business Intelligence Insights</p>
+  <h1 class="title">Data Stories with Tableau</h1>
+  <div class="divider" aria-hidden="true">Solutions In Sight</div>
+  <p class="subtitle cntr-txt">Interactive Dashboards & Business Intelligence</p>
 
   <!-- Dashboard 1: Hotel Revenue & KPIs -->
   <div class="tableau-pro">
     <header class="pro-header cntr-txt">
-      <h2 class="project-title collapsible-trigger" data-target="hotel-tableau-details">
-        <span class="trigger-main-text">📊 Hotel Revenue & KPIs: An Insight Dashboard</span>
-        <span class="project-subtext">Tableau Calculated Fields Executive Suite</span>
-      </h2>
+      <button class="project-title collapsible-trigger" type="button" aria-expanded="false" aria-controls="hotel-tableau-details">
+        <span class="trigger-main-text">🏨 Hotel Revenue & KPIs: An Insight Dashboard</span>
+        <span class="project-subtext">Tableau • Calculated Fields • Executive Suite</span>
+      </button>
     </header>
     <div id="hotel-tableau-details" class="collapsible-content">
       <div class="card">
@@ -128,15 +128,13 @@
     </div>
   </div>
 
-  <div class="divider" aria-hidden="true"></div>
-
   <!-- Dashboard 2: Novel Drug Dev -->
   <div class="tableau-pro">
     <header class="pro-header cntr-txt">
-      <h2 class="project-title collapsible-trigger" data-target="drug-dev-details">
+      <button class="project-title collapsible-trigger" type="button" aria-expanded="false" aria-controls="drug-dev-details">
         <span class="trigger-main-text">💊 Novel Drug Dev: Statistical Validation of Treatment Effects</span>
-        <span class="project-subtext">Tableau Calculated Fields SEM Error Bars</span>
-      </h2>
+        <span class="project-subtext">Tableau • Calculated Fields • SEM Error Bars</span>
+      </button>
     </header>
     <div id="drug-dev-details" class="collapsible-content">
       <div class="card">
@@ -177,15 +175,13 @@
     </div>
   </div>
 
-  <div class="divider" aria-hidden="true"></div>
-
   <!-- Dashboard 3: Cycling Through Data -->
   <div class="tableau-pro">
     <header class="pro-header cntr-txt">
-      <h2 class="project-title collapsible-trigger" data-target="cycling-tableau-details">
+      <button class="project-title collapsible-trigger" type="button" aria-expanded="false" aria-controls="cycling-tableau-details">
         <span class="trigger-main-text">🚴 Cycling Through Data: Actionable Insights on Rider Behavior</span>
-        <span class="project-subtext">Tableau Calculated Fields Segmentation</span>
-      </h2>
+        <span class="project-subtext">Tableau • Calculated Fields • Segmentation</span>
+      </button>
     </header>
     <div id="cycling-tableau-details" class="collapsible-content">
       <div class="card">
@@ -226,15 +222,13 @@
     </div>
   </div>
 
-  <div class="divider" aria-hidden="true"></div>
-
   <!-- Dashboard 4: From Farm to Finance -->
   <div class="tableau-pro">
     <header class="pro-header cntr-txt">
-      <h2 class="project-title collapsible-trigger" data-target="farm-finance-details">
+      <button class="project-title collapsible-trigger" type="button" aria-expanded="false" aria-controls="farm-finance-details">
         <span class="trigger-main-text">🌾 From Farm to Finance: Price Trend Correlations</span>
-        <span class="project-subtext">Tableau Spearman Correlation Statistics</span>
-      </h2>
+        <span class="project-subtext">Tableau • Spearman Correlation • Statistics</span>
+      </button>
     </header>
     <div id="farm-finance-details" class="collapsible-content">
       <div class="card">
@@ -279,7 +273,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('.collapsible-trigger').forEach(function(trigger) {
         trigger.addEventListener('click', function() {
-            const targetId = this.dataset.target;
+            const targetId = this.getAttribute('aria-controls');
             const targetContent = document.getElementById(targetId);
             const isActive = targetContent.classList.contains('active');
 
@@ -289,11 +283,13 @@ document.addEventListener('DOMContentLoaded', function() {
             });
             document.querySelectorAll('.collapsible-trigger').forEach(function(tr) {
                 tr.classList.remove('active');
+                tr.setAttribute('aria-expanded', 'false');
             });
 
             // If it was not active, open it
             if (!isActive) {
                 this.classList.add('active');
+                this.setAttribute('aria-expanded', 'true');
                 targetContent.classList.add('active');
             }
         });
